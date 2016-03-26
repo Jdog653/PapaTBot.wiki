@@ -40,7 +40,7 @@ In order to get the total number of quotes, use the following command: `!quote c
 
 `!quote add "This is a test quote" - Jdog653 (3/26/16)` 
 
-            -> Adds the quote "This is a test quote" said by Jdog653 on date 3/26/16
+ -> Adds the quote "This is a test quote" said by Jdog653 on date 3/26/16
 
 `!quote remove 1` -> Removes the first quote from the list
 
